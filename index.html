@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Francia 2026">
+<meta name="theme-color" content="#1f4e79">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
+<title>Francia 2026</title>
+<style>
+  body { margin: 0; font: 17px/1.4 -apple-system, system-ui, sans-serif; background: #f5f6f8; color: #1d2330;
+    min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+  main { width: min(92vw, 380px); background: #fff; border-radius: 16px; padding: 24px; box-shadow: 0 4px 20px #0001; }
+  h1 { margin: 0 0 6px; font-size: 22px; color: #1f4e79; }
+  p { margin: 0 0 16px; color: #4a5160; }
+  input { box-sizing: border-box; width: 100%; font-size: 20px; padding: 12px; border: 2px solid #c9ced8; border-radius: 10px; }
+  button { margin-top: 12px; width: 100%; font-size: 18px; padding: 13px; border: 0; border-radius: 10px; background: #1f4e79; color: #fff; }
+  button:disabled { opacity: .6; }
+  #esito { margin-top: 12px; min-height: 1.4em; color: #a32020; }
+  #esito.ok { color: #1e6b33; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Francia 2026</h1>
+  <p>Scrivi la password una volta sola. Poi l'app funziona anche senza internet.</p>
+  <form id="modulo">
+    <input id="pw" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="Password" required>
+    <button id="entra" type="submit">Entra</button>
+  </form>
+  <div id="esito" role="status"></div>
+</main>
+<script>
+const SALE = "4e5834bc5ab9095dc5b201b8a5518d97", ITER = 310000, INDICE = "c/ea6879c8cf4935144cd7555bcd1a5e01.bin";
+const esito = document.getElementById("esito"), bottone = document.getElementById("entra");
+function salva(grezza) {
+  return new Promise((ok, ko) => {
+    const r = indexedDB.open("francia-chiave", 1);
+    r.onupgradeneeded = () => r.result.createObjectStore("k");
+    r.onerror = () => ko(r.error);
+    r.onsuccess = () => {
+      const t = r.result.transaction("k", "readwrite");
+      t.objectStore("k").put(grezza, "aes");
+      t.oncomplete = () => ok();
+      t.onerror = () => ko(t.error);
+    };
+  });
+}
+function esadecimale(h) { return new Uint8Array(h.match(/../g).map(x => parseInt(x, 16))); }
+document.getElementById("modulo").addEventListener("submit", async ev => {
+  ev.preventDefault();
+  bottone.disabled = true; esito.className = ""; esito.textContent = "Controllo la password…";
+  try {
+    const pw = document.getElementById("pw").value.trim().toLowerCase();
+    const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveBits"]);
+    const grezza = await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: esadecimale(SALE), iterations: ITER }, base, 256);
+    const k = await crypto.subtle.importKey("raw", grezza, "AES-GCM", false, ["decrypt"]);
+    const r = await fetch(INDICE, { cache: "no-cache" });
+    if (!r.ok) throw new Error("rete");
+    const tutto = new Uint8Array(await r.arrayBuffer());
+    try { await crypto.subtle.decrypt({ name: "AES-GCM", iv: tutto.slice(0, 12) }, k, tutto.slice(12)); }
+    catch { esito.textContent = "Password sbagliata. Riprova."; bottone.disabled = false; return; }
+    await salva(grezza);
+    esito.className = "ok"; esito.textContent = "Giusta. Preparo l'app sul telefono, attendi…";
+    const reg = await navigator.serviceWorker.register("sw.js", { updateViaCache: "none" });
+    await navigator.serviceWorker.ready;
+    if (!navigator.serviceWorker.controller) {
+      await new Promise(ok => { navigator.serviceWorker.addEventListener("controllerchange", ok, { once: true }); setTimeout(ok, 4000); });
+    }
+    location.replace(location.pathname.replace(/index\.html$/, "") || "./");
+  } catch (e) {
+    esito.textContent = e.message === "rete" ? "Serve internet per il primo accesso. Riprova quando sei collegato." : "Errore: " + e.message;
+    bottone.disabled = false;
+  }
+});
+if (!("serviceWorker" in navigator) || !window.crypto?.subtle) {
+  esito.textContent = "Questo browser non va bene. Apri il link con Safari.";
+  bottone.disabled = true;
+}
+</script>
+</body>
+</html>
