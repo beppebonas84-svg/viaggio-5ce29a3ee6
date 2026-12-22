@@ -91,7 +91,7 @@ self.addEventListener("fetch", e => {
   })());
 });
 
-const CACHE = "francia-2026-v83";
+const CACHE = "francia-2026-v84";
 const BASE_MAPPA = "francia-mappa-v15";
 const RISORSE_MAPPA = [
   "vendor/protomaps/protomaps-leaflet.js", "c/44f5ce0a01d89f69963db0807736635f.bin", "c/bb34aad1b6ddd787cb7fd3d065f4e793.bin",
