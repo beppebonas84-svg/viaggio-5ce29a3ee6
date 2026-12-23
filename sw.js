@@ -1,6 +1,6 @@
 // Copia online cifrata: generata da strumenti/crea-online.js, non modificare a mano.
 const SALE = "4e5834bc5ab9095dc5b201b8a5518d97";
-const TIPI_CIFRATI = {"f2b2365ddd9db5fde02ada27826d0173":"image/jpeg","ad5706a5b33aaf0e37fd7d30486c7c6c":"image/jpeg","44f5ce0a01d89f69963db0807736635f":"text/javascript; charset=utf-8","bb34aad1b6ddd787cb7fd3d065f4e793":"text/css; charset=utf-8","28c3e3383f7923623dfa6bc8bcd06c8e":"application/json; charset=utf-8","d554b4586657b462590650eceeedb5c9":"application/json; charset=utf-8","bda1e6684a02dd4931ad716ff26709ba":"application/json; charset=utf-8","ea6879c8cf4935144cd7555bcd1a5e01":"text/html; charset=utf-8","5963f925d72f7e4a07648984ba95e26f":"text/css; charset=utf-8","0ec5444b8bd477bb11c4c0de6c82ed19":"text/css; charset=utf-8","53b4e283a0df7a5640cd13b5d5b73df0":"text/css; charset=utf-8","e087b06da22d4c71a06e9e00ca6b4bc4":"text/javascript; charset=utf-8","504ba8b4753b3a53c60628d77db41cba":"text/css; charset=utf-8","2468cfb44f361033155e800c2c2e446b":"text/javascript; charset=utf-8","dc7c09c2d1b9063f554b75f3d4bbd007":"text/css; charset=utf-8","444e4741f5c898bb4eaf6af85a29bf11":"text/javascript; charset=utf-8","26188ef56aae3b02bf59f5a16d48ceab":"text/javascript; charset=utf-8","7b513910e4c574a6db8ae34ea806c7fe":"text/javascript; charset=utf-8","7bc6ba204967bfb34a388aefe72ccab8":"text/javascript; charset=utf-8","bac4e1767981c80e92074c162d65dcb9":"text/javascript; charset=utf-8","8c16a110c4c1e8533c33d255d6c09a58":"image/png","a540d5cbef7be0cfaecafdb0bb4b8c1d":"image/png","7f05141263664c013fd6125a4d041b37":"image/png","c974193e34017dcdb710325c53461bb7":"image/png","d3749f4d1c77cba3391043047312c959":"image/png","bf26af760bf62fae3cf72d1f7ec6617b":"image/png","ed609eef361812682b8b955c5c73b117":"image/png","772f4c60116d35972ec5b8a7b32f2878":"image/png","4774900604eb7f6f9f94aca62840d475":"image/png","6b70938d1757cc5f38908319d0d706bb":"image/png","0945d3f71e11f58fd1ba399721d08fe5":"image/png","21d232995d70f77fb1d2fd6e7547ac98":"image/png","40145eb1739af148a8c914dfa153f815":"image/png","0067159bd4f6244652aa90118ca8d8eb":"image/png","9c4e9c3c2769737cfccb7cba45831de6":"image/png","cb3a790b6af24314ae6d9e2d5365f4a3":"image/png","eab9f0f0c5114092c8bed6dbb180a2cb":"image/png","7e510aa3292c85d2771ef9bb045b9790":"image/png","b3be8568c3cdda3ea35e4ef88c77e4bc":"image/png","b07452f0c89f548457c78c6d11f2dd5a":"image/png","456c003ff5a1a2b03a7078994dcd4dad":"image/png","f5c97cd2926ea03b175a875d6ec2258d":"text/calendar; charset=utf-8"};
+const TIPI_CIFRATI = {"37a9570050620f9289898c8a026b044e":"image/png","23ce36eb82ac74fbb28968b8a8fa15be":"image/png","f2b2365ddd9db5fde02ada27826d0173":"image/jpeg","ad5706a5b33aaf0e37fd7d30486c7c6c":"image/jpeg","44f5ce0a01d89f69963db0807736635f":"text/javascript; charset=utf-8","bb34aad1b6ddd787cb7fd3d065f4e793":"text/css; charset=utf-8","28c3e3383f7923623dfa6bc8bcd06c8e":"application/json; charset=utf-8","d554b4586657b462590650eceeedb5c9":"application/json; charset=utf-8","bda1e6684a02dd4931ad716ff26709ba":"application/json; charset=utf-8","ea6879c8cf4935144cd7555bcd1a5e01":"text/html; charset=utf-8","5963f925d72f7e4a07648984ba95e26f":"text/css; charset=utf-8","0ec5444b8bd477bb11c4c0de6c82ed19":"text/css; charset=utf-8","53b4e283a0df7a5640cd13b5d5b73df0":"text/css; charset=utf-8","e087b06da22d4c71a06e9e00ca6b4bc4":"text/javascript; charset=utf-8","504ba8b4753b3a53c60628d77db41cba":"text/css; charset=utf-8","2468cfb44f361033155e800c2c2e446b":"text/javascript; charset=utf-8","dc7c09c2d1b9063f554b75f3d4bbd007":"text/css; charset=utf-8","444e4741f5c898bb4eaf6af85a29bf11":"text/javascript; charset=utf-8","26188ef56aae3b02bf59f5a16d48ceab":"text/javascript; charset=utf-8","7b513910e4c574a6db8ae34ea806c7fe":"text/javascript; charset=utf-8","7bc6ba204967bfb34a388aefe72ccab8":"text/javascript; charset=utf-8","bac4e1767981c80e92074c162d65dcb9":"text/javascript; charset=utf-8","8c16a110c4c1e8533c33d255d6c09a58":"image/png","a540d5cbef7be0cfaecafdb0bb4b8c1d":"image/png","7f05141263664c013fd6125a4d041b37":"image/png","c974193e34017dcdb710325c53461bb7":"image/png","d3749f4d1c77cba3391043047312c959":"image/png","bf26af760bf62fae3cf72d1f7ec6617b":"image/png","ed609eef361812682b8b955c5c73b117":"image/png","772f4c60116d35972ec5b8a7b32f2878":"image/png","4774900604eb7f6f9f94aca62840d475":"image/png","6b70938d1757cc5f38908319d0d706bb":"image/png","0945d3f71e11f58fd1ba399721d08fe5":"image/png","21d232995d70f77fb1d2fd6e7547ac98":"image/png","40145eb1739af148a8c914dfa153f815":"image/png","0067159bd4f6244652aa90118ca8d8eb":"image/png","9c4e9c3c2769737cfccb7cba45831de6":"image/png","cb3a790b6af24314ae6d9e2d5365f4a3":"image/png","eab9f0f0c5114092c8bed6dbb180a2cb":"image/png","7e510aa3292c85d2771ef9bb045b9790":"image/png","b3be8568c3cdda3ea35e4ef88c77e4bc":"image/png","b07452f0c89f548457c78c6d11f2dd5a":"image/png","456c003ff5a1a2b03a7078994dcd4dad":"image/png","f5c97cd2926ea03b175a875d6ec2258d":"text/calendar; charset=utf-8"};
 const PUBBLICI_SW = ["vendor/leaflet/leaflet.js","vendor/leaflet/leaflet.css","vendor/leaflet/LICENSE","vendor/leaflet-rotate/leaflet-rotate.js","vendor/leaflet-rotate/LICENSE","vendor/protomaps/protomaps-leaflet.js","vendor/protomaps/LICENSE","dati/anteprima.pmtiles","dati/francia.pmtiles","dati/cartina.json","icon-180.png","icon-192.png","icon-512.png","icon-maskable-192.png","icon-maskable-512.png","manifest.webmanifest"];
 let chiaveAes = null;
 function leggiChiave() {
@@ -38,19 +38,18 @@ async function blobCifrato(e, rel) {
   const scope = self.registration.scope;
   const url = new URL(rel, scope).href;
   const nomeCache = RISORSE_MAPPA.includes(rel) ? BASE_MAPPA : CACHE;
+  // v86: prima la copia salvata. Le versioni nuove arrivano tutte insieme con l'installazione.
   const salvata = await caches.match(url, { cacheName: nomeCache });
+  if (salvata) return salvata;
   try {
-    const controllo = new AbortController();
-    const timer = salvata ? setTimeout(() => controllo.abort(), 3000) : null;
-    const fresca = await fetch(url, { cache: "no-cache", signal: controllo.signal });
-    if (timer) clearTimeout(timer);
+    const fresca = await fetch(url, { cache: "no-cache" });
     if (fresca.ok) {
       const copia = fresca.clone();
       e.waitUntil(caches.open(nomeCache).then(c => c.put(url, copia)).catch(() => {}));
       return fresca;
     }
   } catch {}
-  return salvata || null;
+  return null;
 }
 async function decifra(risposta, k) {
   const tutto = new Uint8Array(await risposta.arrayBuffer());
@@ -58,6 +57,8 @@ async function decifra(risposta, k) {
 }
 async function caricatore(e) {
   const url = new URL("index.html", self.registration.scope).href;
+  const pronta = await caches.match(url, { cacheName: CACHE });
+  if (pronta) return pronta;
   try { const r = await fetch(url, { cache: "no-cache" }); if (r.ok) { const c = r.clone(); e.waitUntil(caches.open(CACHE).then(x => x.put(url, c)).catch(() => {})); return r; } } catch {}
   return (await caches.match(url, { cacheName: CACHE })) || Response.error();
 }
@@ -91,7 +92,7 @@ self.addEventListener("fetch", e => {
   })());
 });
 
-const CACHE = "francia-2026-v85";
+const CACHE = "francia-2026-v86";
 const BASE_MAPPA = "francia-mappa-v15";
 const RISORSE_MAPPA = [
   "vendor/protomaps/protomaps-leaflet.js", "c/44f5ce0a01d89f69963db0807736635f.bin", "c/bb34aad1b6ddd787cb7fd3d065f4e793.bin",
@@ -101,6 +102,8 @@ const ESSENZIALI = [
   ...RISORSE_MAPPA,
   "c/ea6879c8cf4935144cd7555bcd1a5e01.bin", "c/5963f925d72f7e4a07648984ba95e26f.bin", "c/0ec5444b8bd477bb11c4c0de6c82ed19.bin", "c/53b4e283a0df7a5640cd13b5d5b73df0.bin", "c/e087b06da22d4c71a06e9e00ca6b4bc4.bin", "c/504ba8b4753b3a53c60628d77db41cba.bin", "c/2468cfb44f361033155e800c2c2e446b.bin", "c/dc7c09c2d1b9063f554b75f3d4bbd007.bin", "c/444e4741f5c898bb4eaf6af85a29bf11.bin", "c/26188ef56aae3b02bf59f5a16d48ceab.bin", "c/7b513910e4c574a6db8ae34ea806c7fe.bin", "c/7bc6ba204967bfb34a388aefe72ccab8.bin", "c/bac4e1767981c80e92074c162d65dcb9.bin",
   "vendor/leaflet/leaflet.js", "vendor/leaflet/leaflet.css", "vendor/leaflet-rotate/leaflet-rotate.js",
+  "c/37a9570050620f9289898c8a026b044e.bin",
+  "c/23ce36eb82ac74fbb28968b8a8fa15be.bin",
   "c/8c16a110c4c1e8533c33d255d6c09a58.bin",
   "c/a540d5cbef7be0cfaecafdb0bb4b8c1d.bin",
   "c/7f05141263664c013fd6125a4d041b37.bin",
@@ -132,29 +135,70 @@ function rispostaValida(file, risposta) {
   return risposta?.ok && !risposta.redirected && (file === "index.html" || !tipo.includes("text/html"));
 }
 
-// Sia all'installazione sia al tocco si usano solo i nomi locali elencati sopra.
-async function salvaFile(soloMancanti) {
-  const cache = await caches.open(CACHE);
-  const mappe = await caches.open(BASE_MAPPA);
-  const mancanti = [];
-  await Promise.all([...ESSENZIALI, ...FACOLTATIVI].map(async file => {
-    try {
-      const url = new URL(file, self.registration.scope);
-      const archivio = RISORSE_MAPPA.includes(file) ? mappe : cache;
-      if (soloMancanti && rispostaValida(file, await archivio.match(url))) return;
-      const risposta = await fetch(url, { cache: "reload" });
-      if (!rispostaValida(file, risposta)) throw new Error("Risposta non valida " + risposta.status);
-      await archivio.put(url, risposta);
-    } catch (errore) {
-      console.warn("File offline non salvato", file, errore);
-      if (ESSENZIALI.includes(file)) mancanti.push(file);
+// v86: impronta di ogni file. Un file gia' sul telefono e non cambiato non si riscarica;
+// un file scaricato a meta' o di un'altra versione non viene mai salvato.
+const FIRME = {"vendor/protomaps/protomaps-leaflet.js":"26af014f7b1af308ec120b791cff7665","c/44f5ce0a01d89f69963db0807736635f.bin":"c6e47d4dbf390d97150450f48f995c4a","c/bb34aad1b6ddd787cb7fd3d065f4e793.bin":"4ad6788ee818b9323b937e68d6b8b271","c/28c3e3383f7923623dfa6bc8bcd06c8e.bin":"cad3e342877c32b257f1a51473175bde","c/d554b4586657b462590650eceeedb5c9.bin":"98ba490b8941927d8a447f0891ba8563","c/bda1e6684a02dd4931ad716ff26709ba.bin":"2117b033ecf1baa50ef10cf48e5a8307","dati/anteprima.pmtiles":"6f7c11eb880660ba158aa73029959d3e","dati/cartina.json":"1f1755edd404312eac2ea755bb305bcc","c/ea6879c8cf4935144cd7555bcd1a5e01.bin":"906a27232e1b786f37dcc8b1fe9f6c1f","c/5963f925d72f7e4a07648984ba95e26f.bin":"351fa1df0f619131cd6bc539688e3370","c/0ec5444b8bd477bb11c4c0de6c82ed19.bin":"d89badd185bb27499415d09c1b5fd688","c/53b4e283a0df7a5640cd13b5d5b73df0.bin":"341ed3f9e3220a897280b96067a0000e","c/e087b06da22d4c71a06e9e00ca6b4bc4.bin":"aea9e904a457ee3723ec65775bad6347","c/504ba8b4753b3a53c60628d77db41cba.bin":"6714c98afb77ba098b2eb84ce566150f","c/2468cfb44f361033155e800c2c2e446b.bin":"b7d60cc964c26222214f754efa5bda61","c/dc7c09c2d1b9063f554b75f3d4bbd007.bin":"752dcbe1786132539bfd1833db18faf8","c/444e4741f5c898bb4eaf6af85a29bf11.bin":"6a380a60c87bd58bd0afb40d085b5963","c/26188ef56aae3b02bf59f5a16d48ceab.bin":"1330cc725acbd6b764cba1ed0300cb4c","c/7b513910e4c574a6db8ae34ea806c7fe.bin":"64e0531807055ec6a81dcc7e2f0cb51c","c/7bc6ba204967bfb34a388aefe72ccab8.bin":"3747fcbc4c29c31154bd763d579b4047","c/bac4e1767981c80e92074c162d65dcb9.bin":"21b7b56da4c1562a54f277da733c67a8","vendor/leaflet/leaflet.js":"db49d009c841f5ca34a888c96511ae93","vendor/leaflet/leaflet.css":"a7837102824184820dfa198d1ebcd109","vendor/leaflet-rotate/leaflet-rotate.js":"e5dd03a07922286c5e2c67b036cf3f05","c/37a9570050620f9289898c8a026b044e.bin":"75a2267865f1c958b5f3816e2133f740","c/23ce36eb82ac74fbb28968b8a8fa15be.bin":"f3b728624f20522ffe9babefae671656","c/8c16a110c4c1e8533c33d255d6c09a58.bin":"c8b5517923b9b53a71aaefbc1af2fa3a","c/a540d5cbef7be0cfaecafdb0bb4b8c1d.bin":"0f7ae5a9a768d54553be14c9cfc7cde1","c/7f05141263664c013fd6125a4d041b37.bin":"ae10a48227089e2ce4811277a161d188","c/c974193e34017dcdb710325c53461bb7.bin":"50adc34a543cd56b295c226d4be8b83b","c/d3749f4d1c77cba3391043047312c959.bin":"0cf89310fc06af468d9da86a128c50b9","c/bf26af760bf62fae3cf72d1f7ec6617b.bin":"7f7d5217a608c08497dd918047221549","c/ed609eef361812682b8b955c5c73b117.bin":"23cfcdc33a10215494afa60c20b3fd6b","c/772f4c60116d35972ec5b8a7b32f2878.bin":"d8f0c45541f4fcafa3790bc8b17f9b42","c/4774900604eb7f6f9f94aca62840d475.bin":"e28eb6e136583be575eeb1b0e0e35db9","c/6b70938d1757cc5f38908319d0d706bb.bin":"166c2bd20092f4d1ae7d1be0a09d95d8","c/0945d3f71e11f58fd1ba399721d08fe5.bin":"d97f366fe8d4c60270b507497754afd1","c/21d232995d70f77fb1d2fd6e7547ac98.bin":"30c332f566759a8098e06c1c3cd394cd","c/40145eb1739af148a8c914dfa153f815.bin":"23a6a40ab409f1eab4d5544d8d18adeb","c/0067159bd4f6244652aa90118ca8d8eb.bin":"31ddcf4511943f347cc494d7a13a5f18","c/9c4e9c3c2769737cfccb7cba45831de6.bin":"a3ce4023c5f1a2768287e767d5697fb0","c/cb3a790b6af24314ae6d9e2d5365f4a3.bin":"c791cd989d36f86971b7e996d6bcca74","c/eab9f0f0c5114092c8bed6dbb180a2cb.bin":"112e9062d13d2458cf3f5ac9d88ba22c","c/7e510aa3292c85d2771ef9bb045b9790.bin":"d48595ab6eb321442364e799aa6c5ca2","c/b3be8568c3cdda3ea35e4ef88c77e4bc.bin":"37a0ee390a3cdf12d2c1162f4b68a494","c/b07452f0c89f548457c78c6d11f2dd5a.bin":"d85e2726ef5a24910cfb22ec723e1ef4","c/456c003ff5a1a2b03a7078994dcd4dad.bin":"a42d570d83e39f088a31a64fb9f8687a","c/ad5706a5b33aaf0e37fd7d30486c7c6c.bin":"9030a7771b271f66deeb9a2854d05339","c/f2b2365ddd9db5fde02ada27826d0173.bin":"25c94178dedd3dd646512e0672a369b2","icon-180.png":"6f1b3dbd3d924af250c702669d78e112","icon-192.png":"830b1da94a8bf44660a67f0caef711a5","icon-512.png":"0cc676ca94979c3fbc977106204bd8a3","icon-maskable-192.png":"830b1da94a8bf44660a67f0caef711a5","icon-maskable-512.png":"0cc676ca94979c3fbc977106204bd8a3","index.html":"fdabf17093b35ed67a19999bdae9a3c4","manifest.webmanifest":"1bbe31dba5fa5d325d21dea2fd8396f7","c/f5c97cd2926ea03b175a875d6ec2258d.bin":"3beaed1d84702b271347037223b519d1"};
+async function firma(dati) {
+  const h = await crypto.subtle.digest("SHA-256", dati);
+  return [...new Uint8Array(h)].map(b => b.toString(16).padStart(2, "0")).join("").slice(0, 32);
+}
+function nuovaRisposta(dati, tipo) {
+  return new Response(dati, { headers: { "Content-Type": tipo || "application/octet-stream", "Content-Length": String(dati.byteLength) } });
+}
+async function copiaBuona(file, url) {
+  const nomi = (await caches.keys()).filter(k => /^francia-(2026|mappa)-v\d+$/.test(k));
+  for (const n of [CACHE, BASE_MAPPA, ...nomi.filter(k => k !== CACHE && k !== BASE_MAPPA).reverse()]) {
+    if (!nomi.includes(n)) continue;
+    const r = await caches.match(url, { cacheName: n });
+    if (!r?.ok) continue;
+    const dati = await r.arrayBuffer();
+    if (await firma(dati) === FIRME[file]) return { dati, tipo: r.headers.get("content-type"), qui: n };
+  }
+  return null;
+}
+async function scaricaUno(file, url) {
+  // Si interrompe solo se per 25 secondi non arriva piu' niente: con la rete lenta basta aspettare.
+  const ctrl = new AbortController();
+  let timer;
+  const rinnova = () => { clearTimeout(timer); timer = setTimeout(() => ctrl.abort(), 25000); };
+  rinnova();
+  try {
+    const r = await fetch(url.href + "?v=" + FIRME[file], { cache: "no-store", signal: ctrl.signal });
+    if (!rispostaValida(file, r)) throw new Error("Risposta non valida " + r.status);
+    const pezzi = [], lettore = r.body.getReader();
+    for (;;) { const { value, done } = await lettore.read(); if (done) break; rinnova(); pezzi.push(value); }
+    const dati = await new Blob(pezzi).arrayBuffer();
+    if (await firma(dati) !== FIRME[file]) throw new Error("File non ancora aggiornato");
+    return { dati, tipo: r.headers.get("content-type") };
+  } finally { clearTimeout(timer); }
+}
+async function salvaFile(avanza) {
+  const elenco = [...ESSENZIALI, ...FACOLTATIVI], coda = [...elenco], mancanti = [];
+  let fatti = 0;
+  async function lavora() {
+    while (coda.length) {
+      const file = coda.shift(), url = new URL(file, self.registration.scope);
+      const archivio = RISORSE_MAPPA.includes(file) ? BASE_MAPPA : CACHE;
+      let errore = null;
+      for (let prova = 0; prova < 3; prova++) {
+        try {
+          let f = await copiaBuona(file, url);
+          if (!f) f = await scaricaUno(file, url);
+          if (f.qui !== archivio) await (await caches.open(archivio)).put(url, nuovaRisposta(f.dati, f.tipo));
+          errore = null; break;
+        } catch (e) { errore = e; if (self.navigator.onLine === false) break; await new Promise(ok => setTimeout(ok, 1500 * (prova + 1))); }
+      }
+      if (errore) { console.warn("File offline non salvato", file, errore); if (ESSENZIALI.includes(file)) mancanti.push(file); }
+      avanza?.(++fatti, elenco.length);
     }
-  }));
+  }
+  await Promise.all([lavora(), lavora(), lavora(), lavora()]);
   return mancanti;
 }
 
 async function installa() {
-  const mancanti = await salvaFile(false);
+  const dillo = async (n, su) => { for (const c of await self.clients.matchAll({ includeUncontrolled: true })) c.postMessage({ aggiornamento: [n, su] }); };
+  const mancanti = await salvaFile(dillo);
   if (mancanti.length) throw new Error("File indispensabili mancanti: " + mancanti.join(", "));
   await self.skipWaiting();
 }
@@ -174,7 +218,7 @@ self.addEventListener("message", e => {
   const elenco = { cache: CACHE, file: ESSENZIALI, facoltativi: FACOLTATIVI, mappe: RISORSE_MAPPA, base: BASE_MAPPA };
   if (e.data === "file-offline") e.ports[0]?.postMessage(elenco);
   if (e.data === "prepara-offline" && e.ports[0]) {
-    e.waitUntil(salvaFile(true).then(() => e.ports[0].postMessage(elenco),
+    e.waitUntil(salvaFile((n, su) => e.ports[0].postMessage({ avanza: [n, su] })).then(() => e.ports[0].postMessage(elenco),
       () => e.ports[0].postMessage(null)));
   }
 });
@@ -249,6 +293,7 @@ self.addEventListener("fetch", e => {
     const chiave = pagina ? new URL("index.html", scope).href : richiesta;
     const conosciuto = pagina || ESSENZIALI.some(f => new URL(f, scope).pathname === url.pathname);
     const salvata = await caches.match(chiave, opzioni);
+    if (salvata) return salvata; // v86: prima la copia salvata, anche con la rete lenta
     if (conosciuto && !url.search) {
       try {
         const controllo = new AbortController();
